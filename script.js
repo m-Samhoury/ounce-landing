@@ -92,7 +92,7 @@
     wake();
   });
   sizer.observe(canvas);
-  const watcher = new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) wake(); });
+  const watcher = new IntersectionObserver(entries => { visible = entries.at(-1).isIntersecting; if (visible) wake(); });
   watcher.observe(canvas);
   still.addEventListener('change', wake);
 

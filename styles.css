@@ -1,5 +1,4 @@
-/* Ounce landing, round 3: Direction 1 with three phones, at night.
-   One dark palette on purpose. Indigo is the app-icon field; the metals are the app's chart colours. */
+/* Ounce landing page. One dark palette on purpose. Indigo is the app-icon field; the metals are the app's chart colours. */
 @font-face { font-family: "Geist"; src: url("fonts/geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 :root {
