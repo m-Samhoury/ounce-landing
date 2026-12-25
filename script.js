@@ -1,5 +1,6 @@
 {
   const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const small = matchMedia('(max-width: 63.99rem)');     // the same test the stylesheet hides the tags with
 
   /* The switches: each one flips its phone between two real captures. */
   for (const group of document.querySelectorAll('.switch')) {
@@ -50,12 +51,12 @@
     const t = still.matches ? 40 : 40 + (now - began) / 26000;
     const p = still.matches ? 1 : Math.min(1, (now - began) / 2200);
     const grow = 1 - (1 - p) ** 3;
-    const narrow = W < 1024, span = Math.max(W, 900);
+    const narrow = small.matches, span = Math.max(W, 900);
     g.clearRect(0, 0, W, H);
     g.globalCompositeOperation = 'lighter';
     g.lineJoin = 'round';
     assets.forEach((a, i) => {
-      const end = W * (narrow ? 1.02 : a.x) * grow, step = 5;
+      const end = (narrow ? W * 1.02 : Math.min(W * a.x, W - a.el.offsetWidth - 8)) * grow, step = 5;   // the name stays on screen
       const base = H * (narrow ? .5 + a.y * .5 : a.y);
       const now0 = price(i, t);
       const y = x => {
