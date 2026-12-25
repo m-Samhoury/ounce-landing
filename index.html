@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ounce landing page</title>
+<meta name="description" content="Ounce shows prices for gold, silver, platinum, palladium, copper, bitcoin and ethereum, and what your holdings are worth. Coming to iPhone and Android.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0A16">
+<link rel="icon" href="brand/app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar wrap">
+  <svg class="lockup" viewBox="0 0 250 64" role="img" aria-label="Ounce">
+    <g fill="none" stroke="#B4AFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(-10 0)"><path d="M20.5 15.5 H42.5 L30 30.5 C38.6 30.2 44.5 35 44.5 41.6 C44.5 48.4 38.8 52.5 31.6 52.5 C26.2 52.5 22 50.2 20.2 46.4"/><path d="M25 23.5 H47" stroke-width="3.2"/></g>
+    <text x="58" y="43" fill="#F2F1ED" font-family="Geist, sans-serif" font-weight="500" font-size="30" letter-spacing="6">OUNCE</text>
+  </svg>
+  <nav aria-label="On this page">
+    <a href="#gold">Gold</a>
+    <a href="#private">Privacy</a>
+    <a href="#more">More</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <canvas id="market" aria-hidden="true"></canvas>
+    <div class="tags" id="tags" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="copy">
+        <h1>Prices for gold, silver and bitcoin, and what yours is worth.</h1>
+        <p>Coming to iPhone and Android.</p>
+      </div>
+      <div class="stage">
+        <div class="phone tilted" id="hero-phone">
+          <div class="glass">
+            <img src="img/share.webp" width="900" height="1957" alt="The Holdings screen: a total of $13,119.24, the change today, the gain, and a glowing ring with gold at 64 percent.">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gold" id="gold" aria-labelledby="h-gold">
+    <svg class="history" id="history" aria-hidden="true">
+      <defs>
+        <filter id="blur" x="-5%" y="-40%" width="110%" height="180%"><feGaussianBlur stdDeviation="11"/></filter>
+        <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#EDC25C" stop-opacity="0"/><stop offset=".35" stop-color="#EDC25C"/><stop offset="1" stop-color="#EDC25C"/></linearGradient>
+        <linearGradient id="fall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#EDC25C" stop-opacity=".2"/><stop offset="1" stop-color="#EDC25C" stop-opacity="0"/></linearGradient>
+      </defs>
+      <path id="h-area" fill="url(#fall)"/>
+      <path id="h-halo" fill="none" stroke="url(#fade)" stroke-width="12" stroke-linejoin="round" opacity=".55" filter="url(#blur)"/>
+      <path id="h-line" fill="none" stroke="url(#fade)" stroke-width="2.4" stroke-linejoin="round"/>
+    </svg>
+    <div class="wrap split">
+      <div class="copy">
+        <h2 id="h-gold">Gold today, on any past date, and by the gram.</h2>
+        <p>Press the chart for a date and the change since. Below it, the price per gram at 24, 22, 21 and 18 karat.</p>
+        <div class="switch" role="group" aria-label="Show the gold chart at" data-for="gold-phone">
+          <button type="button" aria-pressed="true" data-state="0">Today</button>
+          <button type="button" aria-pressed="false" data-state="1">1 December</button>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="phone" id="gold-phone" data-state="0">
+          <div class="glass">
+            <img src="img/gold.webp" width="900" height="1957" alt="The Gold screen: $3,876.40 per troy ounce, a month chart with its high and low, and prices per gram.">
+            <img src="img/past-price.webp" width="900" height="1957" alt="The Gold chart pressed at 1 December 2026: $3,944.74 that day, and the change since then.">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="private" id="private" aria-labelledby="h-private">
+    <div class="wrap split flip">
+      <div class="copy">
+        <h2 id="h-private">Hide the amounts, or lock the app.</h2>
+        <p>The eye hides every amount and leaves the percentages. Face ID locks Ounce at once, or after 1 or 5 minutes.</p>
+        <div class="switch" role="group" aria-label="Show the app" data-for="private-phone">
+          <button type="button" aria-pressed="true" data-state="0">Amounts hidden</button>
+          <button type="button" aria-pressed="false" data-state="1">Locked</button>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="phone tilted other" id="private-phone" data-state="0">
+          <div class="glass">
+            <img src="img/hidden.webp" width="900" height="1957" alt="Holdings with amounts hidden: dots in place of the total and each amount, percentages still shown.">
+            <img src="img/lock.webp" width="900" height="1957" alt="The locked app: the Ounce mark and an Unlock with Face ID button.">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="more wrap" id="more" aria-labelledby="h-more">
+    <h2 id="h-more">Also in Ounce</h2>
+    <dl>
+      <div><dt>Coins and bars</dt><dd>Chosen by name: Krugerrand, Maple Leaf, PAMP and others. Jewellery by weight and karat.</dd></div>
+      <div><dt>Widgets</dt><dd>One, four or seven prices on the home screen. Never your holdings.</dd></div>
+      <div><dt>Backup</dt><dd>A file you save, or your Google Drive. Encrypted with your password.</dd></div>
+      <div><dt>Offline</dt><dd>The last prices, with their time.</dd></div>
+      <div><dt>Currency and weight</dt><dd>Your currency. Troy ounces, grams or kilograms.</dd></div>
+      <div><dt>No account</dt><dd>No ads and no tracking.</dd></div>
+    </dl>
+  </section>
+
+  <section class="coming" aria-labelledby="h-coming">
+    <div class="horizon" aria-hidden="true"></div>
+    <div class="wrap">
+      <img src="brand/app-icon.svg" width="96" height="96" alt="">
+      <h2 id="h-coming">Coming to the App Store and Google Play.</h2>
+      <p>iPhone and Android first. Web after.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Prices: gold-api.com. Exchange rates: Frankfurter.</p>
+  <p>The screens show sample holdings and prices.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

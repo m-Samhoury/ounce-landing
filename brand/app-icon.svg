@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Ounce app icon</title>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A30B4"/><stop offset="1" stop-color="#1A1563"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#field)"/>
+  <g transform="translate(512 512) scale(9.920) translate(-32 -32)">
+    <path d="M11 2 H53 L62 11 V53 L53 62 H11 L2 53 V11 Z" fill="none" stroke="#C9C4FF" stroke-opacity=".7" stroke-width="1.6"/>
+    <g fill="none" stroke="#ECEAFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 15.5 H42.5 L30 30.5 C38.6 30.2 44.5 35 44.5 41.6 C44.5 48.4 38.8 52.5 31.6 52.5 C26.2 52.5 22 50.2 20.2 46.4"/><path d="M25 23.5 H47" stroke-width="3.2"/>
+    </g>
+  </g>
+</svg>
